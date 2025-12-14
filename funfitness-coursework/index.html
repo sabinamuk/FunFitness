@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunFitness - Фитнес Клуб</title>
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">Fun<span>Fitness</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#trainers">Тренеры</a></li>
+                    <li><a href="#pricing">Цены</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>ТВОЙ ПУТЬ К ИДЕАЛЬНОЙ ФОРМЕ!</h1>
+            <p>Добро пожаловать в самый современный фитнес-клуб города</p>
+            <a href="#pricing" class="cta-button">НАЧАТЬ ТРЕНИРОВКИ</a>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services">
+        <h2 class="section-title">НАШИ УСЛУГИ</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💪</div>
+                <h3>Силовые тренировки</h3>
+                <p>Современное оборудование для эффективных силовых тренировок</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏃‍♀️</div>
+                <h3>Кардио зона</h3>
+                <p>Беговые дорожки, эллипсы и велотренажеры премиум-класса</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧘‍♀️</div>
+                <h3>Групповые занятия</h3>
+                <p>Йога, пилатес, аэробика и многое другое</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👨‍🏫</div>
+                <h3>Персональный тренинг</h3>
+                <p>Индивидуальный подход от профессиональных тренеров</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Умный подбор тренера -->
+    <section id="trainer-match" style="padding: 3rem 1rem; max-width: 800px; margin: 0 auto;">
+        <h2 class="section-title">ПОМОЖЕМ ПОДОБРАТЬ ТРЕНЕРА!</h2>
+        
+        <div id="quiz-container" style="
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 1.5rem; 
+            border-radius: 15px; 
+            backdrop-filter: blur(10px);
+            margin: 0 1rem;
+        ">
+            <!-- Прогресс-бар -->
+            <div style="margin-bottom: 1.5rem;">
+                <div id="progress-bar" style="
+                    height: 6px; 
+                    background: #ff6b35; 
+                    width: 0%; 
+                    transition: width 0.3s;
+                    border-radius: 3px;
+                "></div>
+            </div>
+            
+            <!-- Вопросы -->
+            <div id="question-container"></div>
+            
+            <!-- Кнопки -->
+            <div style="
+                display: flex; 
+                justify-content: space-between; 
+                margin-top: 1.5rem;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+            ">
+                <button id="prev-btn" style="
+                    display: none; 
+                    background: #555; 
+                    color: white;
+                    border: none;
+                    padding: 0.8rem 1.2rem;
+                    border-radius: 50px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    flex: 1;
+                    min-width: 120px;
+                    font-size: 0.9rem;
+                ">
+                    ← Назад
+                </button>
+                <button id="next-btn" style="
+                    background: linear-gradient(45deg, #ff6b35, #ff8e53);
+                    color: white;
+                    border: none;
+                    padding: 0.8rem 1.2rem;
+                    border-radius: 50px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    flex: 2;
+                    min-width: 150px;
+                    font-size: 0.9rem;
+                ">
+                    Далее →
+                </button>
+            </div>
+        </div>
+        
+        <!-- Результат -->
+        <div id="result-container" style="display: none; margin-top: 2rem; padding: 0 1rem;"></div>
+    </section>
+
+    <!-- Тренеры -->
+    <section id="trainers">
+        <h2 class="section-title">НАШИ ТРЕНЕРЫ</h2>
+        <div class="trainers-grid">
+            <div class="trainer-card">
+                <div class="trainer-image">👨‍💼</div>
+                <div class="trainer-info">
+                    <h3>Константин Кочетов</h3>
+                    <p>Сертифицированный тренер по бодибилдингу</p>
+                    <p>Опыт: 15 лет</p>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <div class="trainer-image">👩‍🏫</div>
+                <div class="trainer-info">
+                    <h3>Анастасия Вишнева</h3>
+                    <p>Специалист по функциональному тренингу</p>
+                    <p>Опыт: 6 лет</p>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <div class="trainer-image">🧘‍♂️</div>
+                <div class="trainer-info">
+                    <h3>Виктор Ковалёв</h3>
+                    <p>Инструктор по йоге и пилатесу</p>
+                    <p>Опыт: 10 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section id="pricing">
+        <h2 class="section-title">АБОНЕМЕНТЫ</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>СТАРТ</h3>
+                <div class="price">1 900 ₽<span class="price-period">/месяц</span></div>
+                <ul class="price-features">
+                    <li>✔️ Разовое посещение</li>
+                    <li>✔️ Кардио зона</li>
+                    <li>❌ Групповые занятия</li>
+                    <li>❌ Персональные тренировки</li>
+                </ul>
+                <a href="#" class="cta-button">ВЫБРАТЬ</a>
+            </div>
+            <div class="price-card popular">
+                <h3>СТАНДАРТ</h3>
+                <div class="price">2 900 ₽<span class="price-period">/месяц</span></div>
+                <ul class="price-features">
+                    <li>✔️ Неограниченный доступ</li>
+                    <li>✔️ Все зоны клуба</li>
+                    <li>✔️ Групповые занятия</li>
+                    <li>❌ Персональные тренировки</li>
+                </ul>
+                <a href="#" class="cta-button">ВЫБРАТЬ</a>
+            </div>
+            <div class="price-card">
+                <h3>ПРЕМИУМ</h3>
+                <div class="price">4 900 ₽<span class="price-period">/месяц</span></div>
+                <ul class="price-features">
+                    <li>✔️ Все включено</li>
+                    <li>✔️ Персональный тренер</li>
+                    <li>✔️ SPA и сауна</li>
+                    <li>✔️ Индивидуальная программа</li>
+                </ul>
+                <a href="#" class="cta-button">ВЫБРАТЬ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+        <h2 class="section-title">КОНТАКТЫ</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <h3>АДРЕС</h3>
+                <p>г. Омск, ул. Омская, 134</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <h3>ТЕЛЕФОН</h3>
+                <p>+7 (800) 555-35-35</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">⏰</div>
+                <h3>ВРЕМЯ РАБОТЫ</h3>
+                <p>Пн-Пт: 7:30-21:00</p>
+                <p>Сб-Вс: 9:00-20:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="logo">Fun<span>Fitness</span></div>
+        <div class="social-links">
+            <a href="#">📘</a>
+            <a href="#">📷</a>
+            <a href="#">🐦</a>
+            <a href="#">📹</a>
+        </div>
+        <p>&copy; 2025 FunFitness. Все права защищены.</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>
